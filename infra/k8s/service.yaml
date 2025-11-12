@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sad-chitra-66d2329cca-srv
+spec:
+  selector:
+    app: sad-chitra-66d2329cca
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
